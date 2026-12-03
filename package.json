@@ -1,0 +1,20 @@
+{
+  "name": "jestplaywright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "pretest": "rimraf -f screenshots; mkdir screenshots",
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "jest": "^29.7.0",
+    "jest-html-reporters": "^3.1.7",
+    "jest-playwright-preset": "^4.0.0",
+    "playwright": "^1.65.1"
+  }
+}
